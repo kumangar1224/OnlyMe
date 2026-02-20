@@ -1,0 +1,120 @@
+
+ body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background: beige;
+ }
+
+ .header-cover {
+    background-color: #f3f0f0ee;
+    padding: 20px;
+    text-align: center;
+ }
+.nav-cover {
+        background-color: rgba(34, 139, 34, 0.1);
+        color: white;
+        padding: 10px;
+        text-align: center;
+        display: flex;
+        margin-right: 10px;
+        justify-content: space-between;
+}
+.buttons-cover {
+        margin: 20px 0;
+        text-align: center;
+        color: green;
+        
+}
+
+.input-cover {
+        margin: 20px 0;
+        text-align: center;
+}
+
+.farm {
+        margin: 10px 0;
+        text-align: center;
+        font-size: 30px;
+        font-weight: bold;
+        color: #2e8b57;
+        box-sizing: inherit;
+        box-shadow: 10px 10px 5px #aaaaaa;
+        padding: 30px 20px 20px 30px;
+        border-radius: 80px;
+        background-color: #e0ffe0;
+}
+
+.image-cover > div {
+        position: relative;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(20px);
+        border-radius: 16px;
+        border: 2px solid rgba(255, 255, 255, 0.25);
+        padding: 1.5rem;
+
+}
+
+    
+.f1, .f2, .f3 {
+        margin: 10px 0;
+        z-index: 1;
+        background-position: center;
+        background-size: cover;
+        height: 300px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+}
+.f1{
+        background-image: url("./farm-img/img-1.jpg");
+        color: white;
+    }
+
+    .f2{
+        background-image: url("./farm-img/img-4.jpeg");
+        color: white;
+    }
+
+    .f3{
+        background-image: url("./farm-img/img-8.jpeg");
+        color: white;
+    }
+
+    
+    .footer-cover {
+        padding: 20px;
+        text-align: center;
+
+    }
+
+    .social-cover {
+        font-weight: bold;
+        margin: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .social-cover a {
+        font-size: 24px;
+        color: #333;
+        text-decoration: none;
+    }
+
+    .scroller {
+        height: 100vh;
+        overflow-y: scroll;
+        scroll-snap-type: y mandatory;
+    }
+    .payment-portal{
+        background-color: #aaaaaa;
+        margin:  20px;
+        padding: 5px;
+        border-radius: 5px;
+    }
+    .payment-portal li{
+        display: flex;
+        justify-content: space-between;
+        
+}
+    
+
